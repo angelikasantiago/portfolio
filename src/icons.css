@@ -1,0 +1,24 @@
+/* Glyphs from the original site's two icon fonts. */
+@font-face { font-family: "bootstrap-icons"; src: url("/fonts/bootstrap-icons.woff2") format("woff2"); }
+@font-face { font-family: "boxicons"; src: url("/fonts/boxicons.woff2") format("woff2"); }
+.icon-house::before { font-family: "bootstrap-icons"; content: "\f425"; }
+.icon-file-earmark-text::before { font-family: "bootstrap-icons"; content: "\f38b"; }
+.icon-folder::before { font-family: "bootstrap-icons"; content: "\f3d7"; }
+.icon-envelope::before { font-family: "bootstrap-icons"; content: "\f32f"; }
+.icon-list::before { font-family: "bootstrap-icons"; content: "\f479"; }
+.icon-x::before { font-family: "bootstrap-icons"; content: "\f62a"; }
+.icon-laptop::before { font-family: "bootstrap-icons"; content: "\f456"; }
+.icon-bag-check::before { font-family: "bootstrap-icons"; content: "\f171"; }
+.icon-check2-square::before { font-family: "bootstrap-icons"; content: "\f271"; }
+.icon-brush::before { font-family: "bootstrap-icons"; content: "\f1d8"; }
+.icon-headset::before { font-family: "bootstrap-icons"; content: "\f414"; }
+.icon-geo-alt::before { font-family: "bootstrap-icons"; content: "\f3e8"; }
+.icon-phone::before { font-family: "bootstrap-icons"; content: "\f4e7"; }
+.icon-arrow-up-short::before { font-family: "bootstrap-icons"; content: "\f145"; }
+.icon-pause-fill::before { font-family: "bootstrap-icons"; content: "\f4c3"; }
+.icon-play-fill::before { font-family: "bootstrap-icons"; content: "\f4f4"; }
+.icon-user::before { font-family: "boxicons"; content: "\ebbf"; }
+.icon-link::before { font-family: "boxicons"; content: "\ea9e"; }
+.icon-github::before { font-family: "boxicons"; content: "\ee8b"; }
+.icon-linkedin::before { font-family: "boxicons"; content: "\ee9e"; }
+.icon-instagram::before { font-family: "boxicons"; content: "\ee93"; }
